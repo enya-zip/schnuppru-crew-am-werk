@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://schnuppru-crew-am-werk.higgsfield.app/sitemap.xml
