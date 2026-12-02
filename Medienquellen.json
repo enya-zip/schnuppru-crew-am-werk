@@ -1,0 +1,55 @@
+{
+  "gesichert": [
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/5e3cf7f7-8856-45c4-9d3e-231bd2b3acad.jpg",
+      "sources": [
+        "app/public/index.html",
+        "app/src/app-meta.json"
+      ],
+      "archivdatei": "app/public/export-medien/d0f95fdc344d-5e3cf7f7-8856-45c4-9d3e-231bd2b3acad.jpg",
+      "spielpfad": "/export-medien/d0f95fdc344d-5e3cf7f7-8856-45c4-9d3e-231bd2b3acad.jpg"
+    },
+    {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/hf_20261101_134556_cfc5a289-9894-4ba8-9832-331b7336d87d.png",
+      "sources": [
+        "design/media-sources.json"
+      ],
+      "archivdatei": "app/public/export-medien/e7c985baf345-hf_20261101_134556_cfc5a289-9894-4ba8-9832-331b7336d87d.png",
+      "spielpfad": "/export-medien/e7c985baf345-hf_20261101_134556_cfc5a289-9894-4ba8-9832-331b7336d87d.png"
+    },
+    {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/hf_20261101_134626_4a4a8e3f-2e0e-441a-ab21-750264a225f4.m4a",
+      "sources": [
+        "design/media-sources.json"
+      ],
+      "archivdatei": "app/public/export-medien/52bbb75232d0-hf_20261101_134626_4a4a8e3f-2e0e-441a-ab21-750264a225f4.m4a",
+      "spielpfad": "/export-medien/52bbb75232d0-hf_20261101_134626_4a4a8e3f-2e0e-441a-ab21-750264a225f4.m4a"
+    },
+    {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/hf_20261101_134633_fa3ed770-7500-4637-92c7-fe9a536b43eb.mp3",
+      "sources": [
+        "design/media-sources.json"
+      ],
+      "archivdatei": "app/public/export-medien/6f9b8f00d543-hf_20261101_134633_fa3ed770-7500-4637-92c7-fe9a536b43eb.mp3",
+      "spielpfad": "/export-medien/6f9b8f00d543-hf_20261101_134633_fa3ed770-7500-4637-92c7-fe9a536b43eb.mp3"
+    },
+    {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/hf_20261101_141357_66a85d20-2574-4b1b-84a1-0af96365d1b7.png",
+      "sources": [
+        "design/media-sources.json"
+      ],
+      "archivdatei": "app/public/export-medien/25a17e34097c-hf_20261101_141357_66a85d20-2574-4b1b-84a1-0af96365d1b7.png",
+      "spielpfad": "/export-medien/25a17e34097c-hf_20261101_141357_66a85d20-2574-4b1b-84a1-0af96365d1b7.png"
+    },
+    {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/hf_20261101_141456_8d8e15a4-226d-4e54-9f2e-9fbe13e6fac2.png",
+      "sources": [
+        "design/media-sources.json"
+      ],
+      "archivdatei": "app/public/export-medien/dc0c255a6912-hf_20261101_141456_8d8e15a4-226d-4e54-9f2e-9fbe13e6fac2.png",
+      "spielpfad": "/export-medien/dc0c255a6912-hf_20261101_141456_8d8e15a4-226d-4e54-9f2e-9fbe13e6fac2.png"
+    }
+  ],
+  "vorhandene_ersatzdateien": [],
+  "nicht_verfuegbar": []
+}

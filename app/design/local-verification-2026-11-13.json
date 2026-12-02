@@ -1,0 +1,30 @@
+{
+  "testedAt": "2026-11-13T13:56:10.182Z",
+  "testScope": "Local UI with simulated server clock at real one-second ticks; no public backend verification",
+  "errors": [],
+  "first": {
+    "phase": "won",
+    "score": 4460,
+    "elapsed": 24,
+    "moves": 9
+  },
+  "second": {
+    "phase": "won",
+    "score": 4425,
+    "elapsed": 23,
+    "moves": 9
+  },
+  "trainingTouch": true,
+  "pauseFrozen": true,
+  "independentMusic": {
+    "music": true,
+    "sfx": false,
+    "musicPaused": false
+  },
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  }
+}
